@@ -57,7 +57,7 @@ test('deals a normal board: 63 cells, queue of five, counters, v1 shell cache', 
     await expect(page.locator('#pipesCount')).toHaveText('0');
     await expect(page.locator('#time')).toHaveText('0:18');
     const sw = await page.evaluate(async () => (await fetch('sw.js')).text());
-    expect(sw).toContain("'plumber-v1'");
+    expect(sw).toContain("'plumber-v2'");
     expect(sw).toContain('apple-touch-icon.png');
 });
 
