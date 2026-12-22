@@ -1,0 +1,15 @@
+{
+  "description": "Plumber - build a pipe run before the water leaks",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0"
+  },
+  "license": "MIT",
+  "name": "plumber-web",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test",
+    "test:e2e": "playwright test"
+  },
+  "version": "1.0.0"
+}
